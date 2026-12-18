@@ -1,0 +1,27 @@
+field_name,source_field,description_zh,suggested_type,unit,unit_status,unit_notes
+grid_id,,本版網格編號，與原始 Shapefile 記錄順序一致，從 1 起算,integer,,識別碼,
+twd97_x_min_m,,網格西界的東向坐標,decimal,m,已確認,原始 PRJ 檔。TWD97 TM2 121 分帶，EPSG:3826
+twd97_y_min_m,,網格南界的北向坐標,decimal,m,已確認,原始 PRJ 檔。TWD97 TM2 121 分帶，EPSG:3826
+center_lon_wgs84,,網格中心的 WGS84 經度,decimal,度,已確認,從原始 TWD97 網格中心轉換至 EPSG:4326
+center_lat_wgs84,,網格中心的 WGS84 緯度,decimal,度,已確認,從原始 TWD97 網格中心轉換至 EPSG:4326
+cec,CEC,陽離子交換量,decimal,cmol(+)/kg,官方參考,農業部田邊好幫手、農試所農業資料服務的對應項目。原始 DBF 未附單位
+ph_h2o,pH_H2O,水法測得的土壤 pH,decimal,無量綱,已確認,
+ph_cacl2,pH_CACL2,氯化鈣法測得的土壤 pH,decimal,無量綱,已確認,
+om_omu,OM_OMU,土壤有機質含量,decimal,%,官方參考,農業部田邊好幫手、農試所農業資料服務的對應項目。原始 DBF 未附單位
+om_water,OM_WATER,有機質相關欄位，指標定義待確認,decimal,,待確認,公開資料集列有原始欄位代碼
+nh4_ca,NH4_CA,1 M 醋酸銨萃取的鈣,decimal,,待確認,農業部田邊好幫手標為 cmol(+)/kg，環境部土壤圖標為 mg/L。原始 DBF 未附單位
+nh4_mg,NH4_MG,1 M 醋酸銨萃取的鎂,decimal,,待確認,農業部田邊好幫手標為 cmol(+)/kg，環境部土壤圖標為 mg/L。原始 DBF 未附單位
+nh4_na,NH4_NA,1 M 醋酸銨萃取的鈉,decimal,,待確認,農業部田邊好幫手標為 cmol(+)/kg，環境部土壤圖標為 mg/L。原始 DBF 未附單位
+nh4_k,NH4_K,1 M 醋酸銨萃取的鉀,decimal,,待確認,農業部田邊好幫手標為 cmol(+)/kg，環境部土壤圖標為 mg/L。原始 DBF 未附單位
+nh4_ion,NH4_ION,醋酸銨萃取的主要陽離子，計算定義待確認,decimal,,待確認,項目名稱參照農試所農業資料服務
+nh4_mn,NH4_MN,1 M 醋酸銨萃取的錳,decimal,,待確認,環境部土壤圖的對應項目標為 mg/L。原始 DBF 未附單位
+nh4_ca_mg,NH4_CA_MG,醋酸銨萃取的鈣鎂比,decimal,無量綱,已確認,鈣、鎂採同一單位時，比值無量綱
+m3_p,M3_P,孟立克三號萃取的磷,decimal,,待確認,農業部田邊好幫手標為 mg/kg，環境部土壤圖標為 mg/L。原始 DBF 未附單位
+m3_k,M3_K,孟立克三號萃取的鉀,decimal,,待確認,環境部土壤圖的對應項目標為 mg/L。原始 DBF 未附單位
+m3_ca,M3_CA,孟立克三號萃取的鈣,decimal,,待確認,環境部土壤圖的對應項目標為 mg/L。原始 DBF 未附單位
+m3_mg,M3_MG,孟立克三號萃取的鎂,decimal,,待確認,環境部土壤圖的對應項目標為 mg/L。原始 DBF 未附單位
+m3_fe,M3_FE,孟立克三號萃取的鐵,decimal,,待確認,環境部土壤圖的對應項目標為 mg/L。原始 DBF 未附單位
+m3_mn,M3_MN,孟立克三號萃取的錳,decimal,,待確認,環境部土壤圖的對應項目標為 mg/L。原始 DBF 未附單位
+m3_cu,M3_CU,孟立克三號萃取的銅,decimal,,待確認,環境部土壤圖的對應項目標為 mg/L。原始 DBF 未附單位
+m3_zn,M3_ZN,孟立克三號萃取的鋅,decimal,,待確認,環境部土壤圖的對應項目標為 mg/L。原始 DBF 未附單位
+m3_b,M3_B,孟立克三號萃取的硼,decimal,,待確認,農業部田邊好幫手標為 mg/kg，環境部土壤圖標為 mg/L。原始 DBF 未附單位
